@@ -1,5 +1,7 @@
 # Little Rock Crime Analysis
 
+[Interactive dashboard is located here.](https://public.tableau.com/app/profile/james.prescott/viz/LittleRockmurdernon-negligenthomicide/Dashboard)
+
 A geospatial and statistical analysis of murder and non-negligent homicide in Little Rock, Arkansas, testing
 whether a neighborhood's position relative to Interstate 630 is associated with carrying a disproportionate
 share of the city's homicides. Built as the Western Governors University D502 Data Analytics Capstone.
@@ -124,8 +126,6 @@ source CSV and shapefiles by relative path, and run the cells top to bottom. The
 `Little_Rock_Neighborhood_incidents.csv` to the repository root.
 
 ## Tableau dashboard
-
-[Interactive dashboard has been published to Tableau Public](https://public.tableau.com/app/profile/james.prescott/viz/LittleRockmurdernon-negligenthomicide/Dashboard)
 
 [Tableau_workbook_full.twb](Tableau_workbook_full.twb) contains six worksheets, which are Neighborhood map,
 Rank, Zone, Total Incidents, Share of Total Incidents, and Disproportionate, assembled into a single
